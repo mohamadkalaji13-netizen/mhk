@@ -1,0 +1,6 @@
+{
+  "name": "صائد النجوم",
+  "description": "لعبة أركيد فضائية عربية سريعة — اجمع النجوم الذهبية وحافظ على تتابعك وتفادَ النيازك.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

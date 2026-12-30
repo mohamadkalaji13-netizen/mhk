@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="55%" stop-color="#0d1330" />
+      <stop offset="100%" stop-color="#191645" />
+    </linearGradient>
+    <radialGradient id="glowM" cx="50%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#050814" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="starGradM" x1="25%" y1="15%" x2="75%" y2="85%">
+      <stop offset="0%" stop-color="#fef9c3" />
+      <stop offset="48%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed background for safe Android maskable cropping -->
+  <rect width="512" height="512" fill="url(#bgM)" />
+  <rect width="512" height="512" fill="url(#glowM)" />
+  <!-- Keep all critical art inside central 72% safe zone -->
+  <g transform="translate(256 256) scale(0.72) translate(-256 -256)">
+    <circle cx="108" cy="116" r="6" fill="#fef3c7" fill-opacity="0.85" />
+    <circle cx="404" cy="128" r="5" fill="#dbeafe" fill-opacity="0.75" />
+    <circle cx="422" cy="336" r="6" fill="#fef3c7" fill-opacity="0.65" />
+    <circle cx="96" cy="356" r="5" fill="#ffffff" fill-opacity="0.6" />
+    <path
+      d="M256 96 L297.2 184.7 L394.4 196.4 L322.6 263.4 L341.5 360.2 L256 312.2 L170.5 360.2 L189.4 263.4 L117.6 196.4 L214.8 184.7 Z"
+      fill="url(#starGradM)"
+      stroke="#fef3c7"
+      stroke-width="7"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M256 146 L278 214 L342 218 L288 258 L256 232 Z"
+      fill="#fffbeb"
+      fill-opacity="0.28"
+    />
+    <path
+      d="M372 346 L381 368 L404 377 L381 386 L372 408 L363 386 L340 377 L363 368 Z"
+      fill="#7dd3fc"
+      fill-opacity="0.92"
+    />
+  </g>
+</svg>
